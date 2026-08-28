@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const Product = require("../models/Product");
+const Product = require("../models/product");
 
 // CREATE PRODUCT (for adding to DB)
 router.post("/", async (req, res) => {
