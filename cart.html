@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="stylesheet" href="fontawesome-free-7.1.0-web/css/all.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo">Edame’s Gadget</a>
+
+  <a href="cart.html" class="cart-icon">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span class="cart-count">0</span>
+  </a>
+</nav>
+
+<section class="cart-container">
+  <h2>Your Cart</h2>
+
+  <div id="cart-items"></div>
+
+  <div class="cart-summary">
+    <h3>Total: $<span id="cart-total">0</span></h3>
+    <button class="checkout-btn">Checkout</button>
+  </div>
+</section>
+
+<script src="cart.js"></script>
+</body>
+</html>

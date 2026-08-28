@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edame's Gadget</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="fontawesome-free-7.1.0-web/css/all.css">
+ 
+</head>
+
+<body>
+
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Power. Style. Performance.</h1>
+    <p>
+      Shop high-quality smartphones and accessories built to match your lifestyle.
+    </p>
+    <button onclick="document.querySelector('.products').scrollIntoView({ behavior: 'smooth' })">
+  Explore Products →
+</button>
+  </div>
+</section>
+
+<nav class="navbar">
+  <div class="logo">Edame’s Gadget</div>
+
+  <ul class="nav-links">
+  <li><a href="#iphones">iPhone</a></li>
+  <li><a href="#androids">Android</a></li>
+  <li><a href="#tablets">Tablets</a></li>
+  <li><a href="#wearables">Wearables</a></li>
+  <li><a href="#accessories">Accessories</a></li>
+</ul>
+  <!-- RIGHT SIDE -->
+  <div class="nav-actions">
+  <div class="search-box">
+    <input type="text" placeholder="Search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </div>
+
+  <a href="account.html" class="icon-link" aria-label="Account">
+    <i class="fa-regular fa-user"></i>
+  </a>
+
+  <a href="#wishlist" class="icon-link" aria-label="Wishlist">
+    <i class="fa-regular fa-heart"></i>
+  </a>
+
+  <a href="cart.html" class="icon-link cart-icon" aria-label="Shopping Cart">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span class="cart-count">0</span>
+</a>
+
+
+</div>
+
+  <div class="menu-toggle">
+  <i class="fa-solid fa-bars"></i>
+</div>
+</nav>
+
+
+<!-- PRODUCTS -->
+<section class="products">
+  <h2>New Arrivals</h2>
+
+  <div class="product-grid" id="products-grid">
+
+    <!-- <div class="product">
+      <span class="badge hot">HOT</span>
+      <div class="product-img">
+        <img src="image1.jpg" alt="iPhone 14 Pro">
+      </div>
+      <h4>iPhone 14 Pro</h4>
+      <p class="price">$800</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <span class="badge new">NEW</span>
+      <div class="product-img">
+        <img src="image2.jpg" alt="Samsung S23">
+      </div>
+      <h4>Samsung Galaxy S23</h4>
+      <p class="price">$520</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="APPLE IPHONE 16 256GB in White.jpg" alt="iphone 16">
+      </div>
+      <h4>Iphone 16</h4>
+      <p class="price">$920</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <span class="badge hot">HOT</span>
+      <div class="product-img">
+        <img src="iPhone 13 Mini Argent 512 Go sans Earpods et sans chargeur avec abonnement Forfait 10Go Apple.jpg" alt="Iphone 13">
+      </div>
+      <h4>Iphone 13</h4>
+      <p class="price">$450</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="HD White Apple iPhone 12 PNG.jpg" alt="Redmi Note 12">
+      </div>
+      <h4>Iphone 12</h4>
+      <p class="price">$340</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <span class="badge new">NEW</span>
+      <div class="product-img">
+        <img src="iPhone 17 Pro Max 2TB - Laranja-cósmico - Distribuidor Autorizado.jpg" alt="iPhone 13">
+      </div>
+      <h4>iPhone 17promax</h4>
+      <p class="price">$1950</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Samsung 25 ultra white.jpg" alt="Samsung A54">
+      </div>
+      <h4>Samsung S25 ultra</h4>
+      <p class="price">$1300</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <span class="badge hot">HOT</span>
+      <div class="product-img">
+        <img src="Samsung Galaxy S24.jpg" alt="Itel S23">
+      </div>
+      <h4>Samsung S24</h4>
+      <p class="price">$190</p>
+      <button class="add-to-cart">Add to Cart</button> -->
+    </div>
+
+  </div>
+</section>
+
+<section class="products accessories" id="accessories">
+  <h2>Accessories</h2>
+
+  <div class="product-grid" id="accessories-grid">
+
+    <!-- <div class="product">
+      <div class="product-img">
+        <img src="For Iphone 15 16 17 Charger, 20W USBC Charger Plug Fast Charging with 6ft USB C to Type C Cable,USB C Charger Cable and Plug Compatible with iPhone 15.jpg" alt="Fast Charger">
+      </div>
+      <h4>Fast Charger</h4>
+      <p class="price">$25</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Power Bank, 6000mAh Magnetico.jpg" alt="Wireless powerbank">
+      </div>
+      <h4>Wireless powerbank</h4>
+      <p class="price">$35</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="POWER BANK POWERCAVI PLUS 20000mAh CON CAVI INTEGRATI-RICARICA VELOCE - Bianco.jpg" alt="Power Bank">
+      </div>
+      <h4>10,000mAh Power Bank</h4>
+      <p class="price">$40</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Leather Gear _ NOMAD®.jpg" alt="Phone Case">
+      </div>
+      <h4>Leather Phone Case</h4>
+      <p class="price">$20</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Cyoo USB-A zu USB-C Ladekabel - 1m in Weiss  _ eBay.jpg" alt="USB Cable">
+      </div>
+      <h4>USB-C Cable</h4>
+      <p class="price">$10</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Adjustable Phone Holder With Stand.jpg" alt="Phone Stand">
+      </div>
+      <h4>Phone Stand</h4>
+      <p class="price">$15</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Lamicall Adjustable Phone Stand for Desk - Foldable Phone Holder Cradle Dock for iPhone 17 16 15 14 Pro Max Plus Air, 13 12 Pro Max Mini, 11 Pro, Xs,.jpg" alt="Phone Stand">
+      </div>
+      <h4>Phone Stand</h4>
+      <p class="price">$15</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Multifunctional Flexible Phone Holder.jpg" alt="Phone Stand">
+      </div>
+      <h4>Phone Stand</h4>
+      <p class="price">$15</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div> -->
+
+
+  </div>
+  
+</section>
+<section class="products wearables" id="wearables">
+  <h2>Wearables</h2>
+
+  <div class="product-grid" id="wearables-grid">
+
+    <!-- <div class="product">
+      <div class="product-img">
+        <img src="Apple watch ultra gps + cellular, 49mm titanium case with white ocean band.jpg" alt="Apple watch series ultra">
+      </div>
+      <h4>Apple watch ultra</h4>
+      <p class="price">$900</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Xiaomi Smart Band 9 Active Fitness Tracker - Pink - Pink.jpg" alt="Fitness Band">
+      </div>
+      <h4>Xiaomi smart band 9</h4>
+      <p class="price">$95</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Apple Watch Series 8 (GPS + Cellular, 45MM) - Starlight Aluminum Case with M_L Starlight Sport Band (Renewed Premium).jpg" alt="Apple Watch">
+      </div>
+      <h4>Apple Watch Series 8</h4>
+      <p class="price">$399</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Galaxy Watch 8.jpg" alt="Samsung Watch">
+      </div>
+      <h4>Galaxy Watch 8</h4>
+      <p class="price">$280</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="boAt Bassheads 105 Wired in Ear Earphones with Mic (White).jpg" alt="Wireless Earbuds">
+      </div>
+      <h4>Wired Earpods</h4>
+      <p class="price">$15</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Quest 2 — Advanced All-In-One Virtual Reality Headset — 128 GB.jpg" alt="VR Headset">
+      </div>
+      <h4>VR Quest 2</h4>
+      <p class="price">$1200</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="AirPod max.jpg" alt="VR Headset">
+      </div>
+      <h4>Airpod Max</h4>
+      <p class="price">$650</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Meta Quest 3S – All-in-One VR Headset 128GB – Immersive, Wireless, & Game-Ready.jpg" alt="VR Headset">
+      </div>
+      <h4>Meta Quest 3s</h4>
+      <p class="price">1500</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Buy AirPods 4 with Active Noise Cancellation….jpg" alt="VR Headset">
+      </div>
+      <h4>Apple airpods 4</h4>
+      <p class="price">$350</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Google Pixel Watch 4 (41mm) - Android Smartwatch with Domed Display, Comprehensive Health and Fitness Tracking, and Help from Gemini - Matte Black Aluminum Case - Obsidian Active Band - LTE, Adult Unisex, Siz.jpg" alt="VR Headset">
+      </div>
+      <h4>Google pixel watch 4</h4>
+      <p class="price">$300</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Ray-ban Medium Black Leatherette Oval Hard Case.jpg" alt="VR Headset">
+      </div>
+      <h4>Ray-ban Meta wayfarer </h4>
+      <p class="price">$350</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Airpods Pro.jpg" alt="Airpod pro">
+      </div>
+      <h4>AirPod pro</h4>
+      <p class="price">$300</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div> -->
+
+  </div>
+</section>
+
+<section class="products androids" id="androids">
+  <h2>Android Phones</h2>
+
+  <div class="product-grid" id="androids-grid">
+
+    <!-- <div class="product">
+      <div class="product-img">
+        <img src="Samsung Galaxy S24.jpg" alt="Samsung Galaxy S23">
+      </div>
+      <h4>Samsung Galaxy S23</h4>
+      <p class="price">$980</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Samsung Galaxy A34 And Galaxy A54 New Photos.jpg" alt="Samsung Galaxy A54">
+      </div>
+      <h4>Samsung Galaxy A34</h4>
+      <p class="price">$460</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Tecno phantom X2 pro.jpg" alt="Tecno Phantom X">
+      </div>
+      <h4>Tecno Phantom X2 pro</h4>
+      <p class="price">$850</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Infinix Zero Ultra pareri si puncte forte.jpg" alt="Infinix Zero Ultra">
+      </div>
+      <h4>Infinix Zero Ultra</h4>
+      <p class="price">$540</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Xiaomi Redmi Note 12 Pro+ 5G 256Go Noir avec abonnement Forfait 140Go 5G Xiaomi.jpg" alt="Redmi Note 12">
+      </div>
+      <h4>Redmi Note 12</h4>
+      <p class="price">$310</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Google Pixel 7 128GB Black 6,3 5G (8GB) Android - GA03923-GB.jpg" alt="Itel S23">
+      </div>
+      <h4>Pixel 7</h4>
+      <p class="price">$330</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Samsung Galaxy S24.jpg" alt="Itel S23">
+      </div>
+      <h4>Samsung S24</h4>
+      <p class="price">$890</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="image2.jpg" alt="Itel S23">
+      </div>
+      <h4>Samsung S23</h4>
+      <p class="price">$690</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Tuimeilibre   Preciazo mínimo para el nuevo….jpg" alt="Itel S23">
+      </div>
+      <h4>Samsung S10+</h4>
+      <p class="price">$220</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Amazon_com_ Google Pixel 8 Pro - Unlocked Android….jpg" alt="Itel S23">
+      </div>
+      <h4>Pixel 8 pro</h4>
+      <p class="price">$720</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+    <div class="product">
+      <div class="product-img">
+        <img src="Kosher Samsung Galaxy S10e All US Carriers - Light Blue _ 1 Year Protection - $37_99 _ Grade B.jpg" alt="Itel S23">
+      </div>
+      <h4>Samsung s10e</h4>
+      <p class="price">$190</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Smartphone Pixel 9 Pro Quartz Rose 128go.jpg" alt="Itel S23">
+      </div>
+      <h4>Pixel 9pro</h4>
+      <p class="price">$890</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Samsung 25 ultra white.jpg" alt="Itel S23">
+      </div>
+      <h4>Samsung S25 ultra</h4>
+      <p class="price">$1300</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Google Pixel 10 Pro - Unlocked Android Smartphone - Gemini AI Assistant, Triple Rear Camera System.jpg" alt="Itel S23">
+      </div>
+      <h4>Pixel 10pro</h4>
+      <p class="price">$1250</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Nothing Phone (2) 128GB - Grau - Ohne Vertrag.jpg" alt="Itel S23">
+      </div>
+      <h4>Nothing phone 2</h4>
+      <p class="price">$390</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Nothing Phone 2a Plus.jpg" alt="Itel S23">
+      </div>
+      <h4>Nothing Phone 2a+</h4>
+      <p class="price">$390</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div> -->
+
+  </div>
+</section>
+
+<section class="products iphones" id="iphones">
+  <h2>iPhones</h2>
+
+  <div class="product-grid" id="iphones-grid">
+  
+    <!-- <div class="product">
+      <div class="product-img">
+        <img src="Apple iPhone 17 Air 256GB - Light Gold.jpg" alt="Samsung Galaxy S23">
+      </div>
+      <h4>Iphone 17 air</h4>
+      <p class="price">$980</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="iphone 16pro max.jpg" alt="">
+      </div>
+      <h4>iPhone 16 Pro Max</h4>
+      <p class="price">$1,399</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Apple iPhone 16e 128GB Branco 6,1_ 48MP iOS 5G.jpg" alt="">
+      </div>
+      <h4>iPhone 16e</h4>
+      <p class="price">$899</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="iPhone 16 Pro 1TB White Titanium….jpg" alt="">
+      </div>
+      <h4>iPhone 16 Pro</h4>
+      <p class="price">$1,199</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div> 
+
+    
+     <div class="product">
+      <div class="product-img">
+        <img src="Iphone 15 Pro Max 256 Go (location) - 1 mois (livraison sous 15 jours).jpg" alt="">
+      </div>
+      <h4>iPhone 15 Pro Max</h4>
+      <p class="price">$1,099</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Image of white iPhone 16.jpg" alt="">
+      </div>
+      <h4>iPhone 16 plus</h4>
+      <p class="price">$1,049</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Oferta_ Apple iPhone 15 (128 GB) — Preto.jpg" alt="">
+      </div>
+      <h4>iPhone 15</h4>
+      <p class="price">$999</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="APPLE IPHONE 14 PRO MAX 2023.jpg" alt="">
+      </div>
+      <h4>iPhone 14pro max</h4>
+      <p class="price">$899</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div> 
+
+  
+    <div class="product">
+      <div class="product-img">
+        <img src="iPhone 14 Pro argent 1To avec abonnement Forfait 2h 20Go Apple.jpg" alt="">
+      </div>
+      <h4>iPhone 14 Pro</h4>
+      <p class="price">$950</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="ipone 14.jpg" alt="">
+      </div>
+      <h4>iPhone 14</h4>
+      <p class="price">$820</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="iPhone 13 Pro Max Azul-Sierra.jpg" alt="">
+      </div>
+      <h4>iPhone 13 Pro</h4>
+      <p class="price">$780</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Apple iPhone SE (64 GB) - Starlight (3rd Generation).jpg" alt="">
+      </div>
+      <h4>iPhone SE (3rd Gen)</h4>
+      <p class="price">$420</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="iPhone 13 Mini Argent 512 Go sans Earpods et sans chargeur avec abonnement Forfait 10Go Apple.jpg" alt="">
+      </div>
+      <h4>iPhone 13</h4>
+      <p class="price">$820</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Apple iPhone 12 Pro.jpg" alt="">
+      </div>
+      <h4>iPhone 12 Pro</h4>
+      <p class="price">$780</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="iPhone 12 (Product Red).jpg" alt="">
+      </div>
+      <h4>iPhone 12</h4>
+      <p class="price">$320</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Apple-iPhone 11 Pro prateado.jpg" alt="">
+      </div>
+      <h4>iPhone 11pr0</h4>
+      <p class="price">$220</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>  -->
+
+  </div>
+</section>
+
+<section class="products tablets" id="tablets">
+  <h2>Tablets</h2>
+
+  <div class="product-grid" id="tablets-grid">
+
+     <!-- <div class="product">
+      <div class="product-img">
+        <img src="Apple iPad Pro.jpg" alt="">
+      </div>
+      <h4>iPad Pro (M4)</h4>
+      <p class="price">$1,299</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="ipad air.jpg" alt="">
+      </div>
+      <h4>iPad Air (M2)</h4>
+      <p class="price">$899</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Samsung Galaxy Tab S9 Ultra WiFi Beige 512GB SM-X910NZEEEUB.jpg" alt="">
+      </div>
+      <h4>Galaxy Tab S9</h4>
+      <p class="price">$799</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Apple iPad (10th Generation) 10_9-inch Liquid Retina Display, 64GB ( 2024-03-20 ).jpg" alt="">
+      </div>
+      <h4>iPad 10th Gen</h4>
+      <p class="price">$599</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div> 
+
+    
+    <div class="product">
+      <div class="product-img">
+        <img src="Restored Samsung Galaxy Tab S9 Ultra 14_6_ 1TB X910 Wifi Only (Refurbished), Beige.jpg" alt="">
+      </div>
+      <h4>Galaxy Tab S9 Ultra</h4>
+      <p class="price">$1,199</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="iPad mini (7th Gen, A17 Pro, 2024) 128Gb, Wi-Fi - Space Grey.jpg" alt="">
+      </div>
+      <h4>iPad Mini (7th Gen)</h4>
+      <p class="price">$499</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Lenovo Tab P12 256GB - Gray - (Wi-Fi).jpg" alt="">
+      </div>
+      <h4>Lenovo Tab P12</h4>
+      <p class="price">$429</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <div class="product-img">
+        <img src="Xiaomi Pad 6 Tablet 8 GB RAM + 256 GB ROM.jpg" alt="">
+      </div>
+      <h4>Xiaomi Pad 6</h4>
+      <p class="price">$399</p>
+      <button class="add-to-cart">Add to Cart</button>
+    </div>  -->
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <h3>Edame’s Gadget</h3>
+      <p>
+        Premium smartphones, tablets, wearables, and accessories —  
+        carefully selected to power your lifestyle.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#iphones">iPhones</a></li>
+        <li><a href="#androids">Android</a></li>
+        <li><a href="#tablets">Tablets</a></li>
+        <li><a href="#wearables">Wearables</a></li>
+        <li><a href="#accessories">Accessories</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><i class="fa-solid fa-phone"></i> 09066805894</p>
+      <p><i class="fa-solid fa-envelope"></i> edamejames086@gmail.com</p>
+    </div>
+
+    <!-- Socials -->
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Edame’s Gadget. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<script src="index.js"></script>
+</body>
+</html>
