@@ -74,7 +74,7 @@ document.addEventListener("click", async (e) => {
     const productId = e.target.dataset.id;
 
     const res = await fetch(
-      "http://localhost:5000/api/cart",
+  "https://edames-gadget-store.onrender.com/api/cart",
       {
         method: "POST",
         headers: {
@@ -94,7 +94,7 @@ document.addEventListener("click", async (e) => {
   }
 });
 async function updateCartCount() {
-  const res = await fetch("http://localhost:5000/api/cart");
+  const res = await fetch("https://edames-gadget-store.onrender.com/api/cart");
 
   const cart = await res.json();
 
@@ -123,7 +123,7 @@ const iphonesGrid = document.querySelector("#iphones-grid");
 const tabletsGrid = document.querySelector("#tablets-grid");
 
 async function loadProducts() {
-  const res = await fetch("http://localhost:5000/api/products");
+  const res = await fetch("https://edames-gadget-store.onrender.com/api/products");
   const products = await res.json();
 
   productsGrid.innerHTML = "";

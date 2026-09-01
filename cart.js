@@ -4,7 +4,7 @@ const cartCount = document.querySelector(".cart-count");
 
 async function loadCart() {
   try {
-    const res = await fetch("http://localhost:5000/api/cart");
+   const res = await fetch("https://edames-gadget-store.onrender.com/api/cart");
     const items = await res.json();
 
     cartItemsContainer.innerHTML = "";
@@ -22,7 +22,7 @@ async function loadCart() {
   <div class="cart-item">
 
     <img
-      src="http://localhost:5000/${product.image}"
+      src="https://edames-gadget-store.onrender.com/${product.image}"
       alt="${product.name}"
       class="cart-image"
     >
@@ -54,7 +54,7 @@ async function loadCart() {
 
 async function removeItem(id) {
   try {
-    await fetch(`http://localhost:5000/api/cart/${id}`, {
+    await fetch(`https://edames-gadget-store.onrender.com/api/cart/${id}`, {
       method: "DELETE"
     });
 
